@@ -1,14 +1,18 @@
 # Instrucciones del proyecto FURDS
 
 ## ESTRUCTURA directorios.
+| Ruta | Propósito / Descripción |
+| --- | --- |
+| `.github/` | Directorio para elementos de GitHub/Copilot |
+| `.github/agents/` | Definiciones de agentes para cada etapa del proceso. |
+| `.github/skills/` | Habilidades reutilizables para generar y publicar documentos. |
+| `.documents/` | Documentación generada durante el proceso. |
+| `.documents/templates/` | Plantillas base de los entregables. |
+| `.demo/code/` | Directorio donde se coloca el código y artefactos del demo. |
+| `CODE/` | Directorio donde se coloca la solución de código final (solución .NET). |
 
-PROJECT/REPOSITORIO
-├── .github/                          # Configuración y automatización de GitHub/Copilot
-│   ├── agents/                       # Definiciones de agentes para cada etapa del proceso
-│   └── skills/                       # Habilidades reutilizables para generar y publicar documentos
-│
-└── .documents/                       # Documentación generada durante el proceso
-    └── templates/                    # Plantillas base de los entregables
+
+
 
 ## LISTA directorios y archivos.
 
