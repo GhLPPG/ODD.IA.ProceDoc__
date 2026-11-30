@@ -47,7 +47,7 @@ Lee los archivos disponibles. Si una ruta indicada no existe, informa cuál falt
    
 5. Realizar una segunda revisión aplicando los criterios de la sección "CRITERIOS DE CALIDAD" de este skill.
 
-6.  Solo si es necesario presentar un maximo de 10 preguntas numeradas, específicas y necesarias para completar o corregir el documento. No conviertas una hipótesis en un hecho.
+6. Solo si es necesario presentar preguntas específicas y necesarias para completar o corregir el documento. No conviertas una hipótesis en un hecho.Un maximo de 10 preguntas de ser necesario.
 
 7. Esperar las respuestas. Después, presentar un resumen en pantalla de los cambios propuestos y solicitar aprobación explícita.
 
